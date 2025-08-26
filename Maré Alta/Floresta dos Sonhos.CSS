@@ -1,0 +1,132 @@
+/* dArc.css - baseado em floresta.css */
+
+/* Fonte e reset */
+body {
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    background: #0a001a;
+    color: #fff;
+}
+
+/* Cabeçalho */
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 40px;
+    background: rgba(0, 0, 0, 0.7);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em;
+    color: #f6e27f;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 1.1em;
+    color: #fff;
+}
+
+/* Seções */
+section {
+    padding: 40px 20px;
+    margin: 20px auto;
+    max-width: 900px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2em;
+    color: #f6e27f;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #f6e27f;
+    padding-bottom: 5px;
+}
+
+/* Tabelas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th, table td {
+    border: 1px solid #f6e27f;
+    padding: 10px;
+    text-align: left;
+}
+
+table th {
+    background-color: #f6e27f;
+    color: #0a001a;
+}
+
+/* Listas */
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+/* Botões (simulação de compra) */
+button {
+    padding: 15px 30px;
+    background: #f6e27f;
+    color: #000;
+    font-size: 1.1em;
+    font-weight: bold;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: all 0.3s;
+}
+
+button:hover {
+    background: #fff;
+    transform: scale(1.1);
+}
+
+/* Mensagem da compra */
+#mensagem {
+    margin-top: 20px;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #7fffd4;
+    text-shadow: 0 0 8px #00ffcc;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.8);
+    margin-top: 40px;
+    font-size: 0.9em;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2em;
+    }
+    
+    section h2 {
+        font-size: 1.6em;
+    }
+    
+    table th, table td {
+        font-size: 0.9em;
+    }
+}
